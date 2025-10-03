@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    background-color: #C4B5A5;
+}
+
+
+nav {
+    display: flex;
+    gap: 566px;
+    margin-left: 120px;
+    margin-right: 42px;
+    margin-top: 61px;
+}
+
+
+nav h1{
+    font-size: 29px;
+    font-weight: 800;
+}
+
+
+.nav-menu {
+    display: flex;
+    gap: 88px;
+}
+
+
+.nav-menu p {
+    margin-top: 12px;
+}
+
+
+.mode{
+    gap: 16px;
+    margin-left: -68px;
+}
+
+
+.LightMode{
+    width: 131px;
+    height: 41px;
+    border-radius: 6px;
+    background-color: #FB982F;
+    font-size: 13px;
+    font-weight: 700;
+    color: black;
+    border: 0px;
+}
+
+
+.DarkMode{
+        width: 131px;
+    height: 41px;
+    border-radius: 6px;
+    background-color: #FB982F;
+    font-size: 13px;
+    font-weight: 700;
+    color: black;
+    border: 0px;
+}
+
+
+.header-text{
+    width: 426px;
+    margin-left: 119px;
+    margin-top: 80px;
+}
+
+
+.header-text h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+
+.header-text p {
+    margin-top: 57px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+.header-text button {
+    width: 195px;
+    height: 53px;
+    border-radius: 40px;
+    background-color: #FA8305;
+    color: black;
+    margin-top: 69px;
+    border: 0px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+.box {
+    display: flex;
+    gap: 157px;
+}
+
+
+.box img {
+    margin-top: 79px;
+    width: 739px;
+    height: 432px;
+}
